@@ -19,6 +19,13 @@ import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
 import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
 import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
 
+/*
+ * Try the katalon code in your laptop and document what you find?
+ * Where to find the variables?
+ * What is the different between global and object repository?
+ * What are other method from WebUI?
+ */
+
 WebUI.comment('Story: Login to CURA system')
 
 WebUI.comment('Given that the user has the valid login information')
