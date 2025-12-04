@@ -19,12 +19,13 @@ import org.openqa.selenium.Keys as Keys
 import org.openqa.selenium.WebDriver
 import org.openqa.selenium.chrome.ChromeDriver
 import org.openqa.selenium.By
-import java.util.concurrent.TimeUnit
+//import java.util.concurrent.TimeUnit
+import java.time.Duration
 
 
 WebDriver driver = new ChromeDriver();
-
-driver.manage().timeouts().implicitlyWait(30, TimeUnit.SECONDS);
+//driver.manage().timeouts().implicitlyWait(30, TimeUnit.SECONDS);
+driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(1));
 driver.get("https://katalon-demo-cura.herokuapp.com");
 driver.findElement(By.id("btn-make-appointment")).click();
 Thread.sleep(1000)

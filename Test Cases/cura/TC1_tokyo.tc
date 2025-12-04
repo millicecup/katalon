@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>16,22,28 error steps</description>
+   <name>TC1_tokyo</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>204a871b-aded-425f-bf45-ab803c4edb09</testCaseGuid>
+</TestCaseEntity>

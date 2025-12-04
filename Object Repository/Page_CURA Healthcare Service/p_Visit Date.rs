@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_Visit Date</name>
+   <tag></tag>
+   <elementGuidId>ab5f919e-c29c-4857-921b-841bfc73df50</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#visit_date</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'visit_date']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;28/11/2025&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>632df35c-2b72-4af3-a89a-4cf96321856c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>visit_date</value>
+      <webElementGuid>0ef97cf3-b54a-44a5-a1e5-171075c85b88</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>28/11/2025</value>
+      <webElementGuid>2b7123e6-045f-46a0-9b7e-57085cb0470f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-66be0a338ca5baeb5a6521ac5667e1ca</value>
+      <webElementGuid>52165f57-dae9-41a2-a93d-d570b5b60c08</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'visit_date']</value>
+      <webElementGuid>a6089105-1d51-4bd4-926d-64d64cf0a977</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'visit_date']</value>
+      <webElementGuid>2677a058-252f-4c82-9c08-a7e6548e4c9a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[@id = 'visit_date' and (text() = '28/11/2025' or . = '28/11/2025')]</value>
+      <webElementGuid>4320e4fb-05ca-43eb-8289-856c807ebf41</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
